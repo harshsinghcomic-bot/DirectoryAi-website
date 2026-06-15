@@ -1,0 +1,6 @@
+{
+  "name": "DirectoryAi",
+  "description": "A trusted public phone-number directory platform for citizens, workers, businesses, and emergency/public services.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

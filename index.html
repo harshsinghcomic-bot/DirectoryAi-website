@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script>
+      // Gracefully shim Vite development HMR WebSockets to prevent console errors in sandboxed iframe previews
+      if (typeof window !== 'undefined') {
+        const OriginalWebSocket = window.WebSocket;
+        if (OriginalWebSocket) {
+          const CustomWebSocket = function(url, protocols) {
+            const isVite = typeof url === 'string' && (url.includes('ws://') || url.includes('wss://') || url.includes('/vite'));
+            if (isVite) {
+              const mock = {};
+              const eventListeners = {};
+              
+              Object.defineProperties(mock, {
+                readyState: { value: 3, writable: true, enumerable: true, configurable: true },
+                url: { value: url, writable: true, enumerable: true, configurable: true },
+                bufferedAmount: { value: 0, writable: true, enumerable: true, configurable: true },
+                extensions: { value: '', writable: true, enumerable: true, configurable: true },
+                protocol: { value: '', writable: true, enumerable: true, configurable: true },
+                binaryType: { value: 'blob', writable: true, enumerable: true, configurable: true },
+                onopen: { value: null, writable: true, enumerable: true, configurable: true },
+                onclose: { value: null, writable: true, enumerable: true, configurable: true },
+                onerror: { value: null, writable: true, enumerable: true, configurable: true },
+                onmessage: { value: null, writable: true, enumerable: true, configurable: true }
+              });
+
+              Object.assign(mock, {
+                send: function() {},
+                close: function() {},
+                addEventListener: function(type, listener) {
+                  if (!eventListeners[type]) eventListeners[type] = [];
+                  eventListeners[type].push(listener);
+                },
+                removeEventListener: function(type, listener) {
+                  if (!eventListeners[type]) return;
+                  eventListeners[type] = eventListeners[type].filter(l => l !== listener);
+                },
+                dispatchEvent: function() { return true; }
+              });
+
+              setTimeout(() => {
+                if (typeof mock.onclose === 'function') {
+                  try { mock.onclose({ wasClean: true, code: 1000, reason: "Shimmed development connection" }); } catch(e) {}
+                }
+                if (eventListeners['close']) {
+                  eventListeners['close'].forEach(cb => {
+                    try { cb({ wasClean: true, code: 1000, reason: "Shimmed development connection" }); } catch(e) {}
+                  });
+                }
+              }, 50);
+
+              return mock;
+            }
+            
+            if (typeof Reflect !== 'undefined' && Reflect.construct) {
+              return Reflect.construct(OriginalWebSocket, arguments);
+            }
+            if (protocols !== undefined) {
+              return new OriginalWebSocket(url, protocols);
+            }
+            return new OriginalWebSocket(url);
+          };
+
+          CustomWebSocket.prototype = OriginalWebSocket.prototype;
+          window.WebSocket = CustomWebSocket;
+        }
+      }
+    </script>
+    <title>DirectoryAi</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+

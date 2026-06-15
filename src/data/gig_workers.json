@@ -1,0 +1,2882 @@
+[
+  {
+    "id": "worker-101",
+    "full_name": "Alok Sharma",
+    "phone_number": "+919726480844",
+    "profession": "Plumber",
+    "category": "Plumbers",
+    "city": "Hyderabad",
+    "area": "Madhapur",
+    "years_of_experience": 1,
+    "rating": 4.8,
+    "total_reviews": 367,
+    "availability_status": "Available",
+    "verification_status": "Verified",
+    "languages": [
+      "Telugu",
+      "English",
+      "Hindi"
+    ],
+    "hourly_rate": 340,
+    "profile_image": "https://randomuser.me/api/portraits/men/15.jpg",
+    "description": "Professional plumber specialized in residential sanitation, pipe repair, and bathroom leak solutions.",
+    "skills": [
+      "Bathroom Fittings",
+      "Drainage Cleansing",
+      "Tap Leakage Control",
+      "Pipe Repair"
+    ],
+    "created_at": "2025-06-19T12:00:00Z"
+  },
+  {
+    "id": "worker-102",
+    "full_name": "Javed Pandey",
+    "phone_number": "+919201585807",
+    "profession": "Plumber",
+    "category": "Plumbers",
+    "city": "Patna",
+    "area": "Boring Road",
+    "years_of_experience": 4,
+    "rating": 4.3,
+    "total_reviews": 134,
+    "availability_status": "Available",
+    "verification_status": "Verified",
+    "languages": [
+      "Hindi",
+      "Bhojpuri",
+      "English"
+    ],
+    "hourly_rate": 530,
+    "profile_image": "https://randomuser.me/api/portraits/men/36.jpg",
+    "description": "Professional plumber specialized in residential sanitation, pipe repair, and bathroom leak solutions.",
+    "skills": [
+      "Pipe Repair",
+      "Bathroom Fittings",
+      "Tap Leakage Control",
+      "Drainage Cleansing"
+    ],
+    "created_at": "2025-03-03T12:00:00Z"
+  },
+  {
+    "id": "worker-103",
+    "full_name": "Salim Nair",
+    "phone_number": "+919480145322",
+    "profession": "Plumber",
+    "category": "Plumbers",
+    "city": "Delhi",
+    "area": "Connaught Place",
+    "years_of_experience": 3,
+    "rating": 3.9,
+    "total_reviews": 324,
+    "availability_status": "Offline",
+    "verification_status": "Verified",
+    "languages": [
+      "Hindi",
+      "English"
+    ],
+    "hourly_rate": 400,
+    "profile_image": "https://randomuser.me/api/portraits/men/41.jpg",
+    "description": "Certified plumber providing quick emergency repair, drainage cleaning, and water pipe replacement services.",
+    "skills": [
+      "Pipe Repair",
+      "Tap Leakage Control",
+      "Drainage Cleansing",
+      "Bathroom Fittings"
+    ],
+    "created_at": "2025-05-06T12:00:00Z"
+  },
+  {
+    "id": "worker-104",
+    "full_name": "Salim Rao",
+    "phone_number": "+919180941067",
+    "profession": "Plumber",
+    "category": "Plumbers",
+    "city": "Mumbai",
+    "area": "Andheri",
+    "years_of_experience": 4,
+    "rating": 4.9,
+    "total_reviews": 175,
+    "availability_status": "Available",
+    "verification_status": "Verified",
+    "languages": [
+      "Marathi",
+      "Hindi",
+      "English"
+    ],
+    "hourly_rate": 560,
+    "profile_image": "https://randomuser.me/api/portraits/men/39.jpg",
+    "description": "Experienced plumbing contractor with expertise in geyser installation, pipe layouts, and luxury fitting repairs.",
+    "skills": [
+      "Pipe Repair",
+      "Bathroom Fittings",
+      "Tap Leakage Control",
+      "Drainage Cleansing"
+    ],
+    "created_at": "2025-06-02T12:00:00Z"
+  },
+  {
+    "id": "worker-105",
+    "full_name": "Vinod Roy",
+    "phone_number": "+919835871459",
+    "profession": "Plumber",
+    "category": "Plumbers",
+    "city": "Bangalore",
+    "area": "Indiranagar",
+    "years_of_experience": 1,
+    "rating": 4.2,
+    "total_reviews": 480,
+    "availability_status": "Available",
+    "verification_status": "Verified",
+    "languages": [
+      "Kannada",
+      "English",
+      "Hindi"
+    ],
+    "hourly_rate": 300,
+    "profile_image": "https://randomuser.me/api/portraits/men/48.jpg",
+    "description": "Professional plumber specialized in residential sanitation, pipe repair, and bathroom leak solutions.",
+    "skills": [
+      "Bathroom Fittings",
+      "Pipe Repair",
+      "Tap Leakage Control",
+      "Drainage Cleansing"
+    ],
+    "created_at": "2025-12-28T12:00:00Z"
+  },
+  {
+    "id": "worker-106",
+    "full_name": "Alok Pillai",
+    "phone_number": "+919498814156",
+    "profession": "Electrician",
+    "category": "Electricians",
+    "city": "Kolkata",
+    "area": "Salt Lake",
+    "years_of_experience": 14,
+    "rating": 4.8,
+    "total_reviews": 241,
+    "availability_status": "Offline",
+    "verification_status": "Verified",
+    "languages": [
+      "Bengali",
+      "Hindi",
+      "English"
+    ],
+    "hourly_rate": 600,
+    "profile_image": "https://randomuser.me/api/portraits/men/3.jpg",
+    "description": "Licensed electrical professional offering inverter repairs, smart house wiring, and modular switchboard fixes.",
+    "skills": [
+      "Wiring Repairs",
+      "Inverter Setup",
+      "Socket Installation",
+      "Fuse Replacement"
+    ],
+    "created_at": "2025-07-07T12:00:00Z"
+  },
+  {
+    "id": "worker-107",
+    "full_name": "Priya Jha",
+    "phone_number": "+919494554969",
+    "profession": "Electrician",
+    "category": "Electricians",
+    "city": "Chennai",
+    "area": "Adyar",
+    "years_of_experience": 18,
+    "rating": 3.7,
+    "total_reviews": 260,
+    "availability_status": "Available",
+    "verification_status": "Verified",
+    "languages": [
+      "Tamil",
+      "English",
+      "Hindi"
+    ],
+    "hourly_rate": 440,
+    "profile_image": "https://randomuser.me/api/portraits/women/46.jpg",
+    "description": "Licensed electrical professional offering inverter repairs, smart house wiring, and modular switchboard fixes.",
+    "skills": [
+      "Wiring Repairs",
+      "Socket Installation",
+      "Inverter Setup",
+      "Fuse Replacement"
+    ],
+    "created_at": "2025-04-01T12:00:00Z"
+  },
+  {
+    "id": "worker-108",
+    "full_name": "Jitendra Rawat",
+    "phone_number": "+919179536679",
+    "profession": "Electrician",
+    "category": "Electricians",
+    "city": "Lucknow",
+    "area": "Hazratganj",
+    "years_of_experience": 8,
+    "rating": 4.5,
+    "total_reviews": 264,
+    "availability_status": "Offline",
+    "verification_status": "Verified",
+    "languages": [
+      "Hindi",
+      "Urdu",
+      "English"
+    ],
+    "hourly_rate": 430,
+    "profile_image": "https://randomuser.me/api/portraits/men/24.jpg",
+    "description": "Licensed electrical professional offering inverter repairs, smart house wiring, and modular switchboard fixes.",
+    "skills": [
+      "Socket Installation",
+      "Inverter Setup",
+      "Wiring Repairs",
+      "Fuse Replacement"
+    ],
+    "created_at": "2025-04-22T12:00:00Z"
+  },
+  {
+    "id": "worker-109",
+    "full_name": "Manoj Roy",
+    "phone_number": "+919580968745",
+    "profession": "Electrician",
+    "category": "Electricians",
+    "city": "Ranchi",
+    "area": "Lalpur",
+    "years_of_experience": 9,
+    "rating": 3.7,
+    "total_reviews": 276,
+    "availability_status": "Available",
+    "verification_status": "Unverified",
+    "languages": [
+      "Hindi",
+      "English"
+    ],
+    "hourly_rate": 420,
+    "profile_image": "https://randomuser.me/api/portraits/men/1.jpg",
+    "description": "Expert electrician seasoned in residential wiring, short-circuits diagnosis, and appliance setups.",
+    "skills": [
+      "Inverter Setup",
+      "Fuse Replacement",
+      "Socket Installation",
+      "Wiring Repairs"
+    ],
+    "created_at": "2025-03-01T12:00:00Z"
+  },
+  {
+    "id": "worker-110",
+    "full_name": "Gagan Chauhan",
+    "phone_number": "+919534852698",
+    "profession": "Electrician",
+    "category": "Electricians",
+    "city": "Pune",
+    "area": "Koregaon Park",
+    "years_of_experience": 4,
+    "rating": 4.3,
+    "total_reviews": 267,
+    "availability_status": "Available",
+    "verification_status": "Verified",
+    "languages": [
+      "Marathi",
+      "Hindi",
+      "English"
+    ],
+    "hourly_rate": 510,
+    "profile_image": "https://randomuser.me/api/portraits/men/29.jpg",
+    "description": "Expert electrician seasoned in residential wiring, short-circuits diagnosis, and appliance setups.",
+    "skills": [
+      "Wiring Repairs",
+      "Socket Installation",
+      "Fuse Replacement",
+      "Inverter Setup"
+    ],
+    "created_at": "2025-05-15T12:00:00Z"
+  },
+  {
+    "id": "worker-111",
+    "full_name": "Vikram Gowda",
+    "phone_number": "+919880924816",
+    "profession": "Driver",
+    "category": "Drivers",
+    "city": "Hyderabad",
+    "area": "Banjara Hills",
+    "years_of_experience": 12,
+    "rating": 3.8,
+    "total_reviews": 314,
+    "availability_status": "Available",
+    "verification_status": "Verified",
+    "languages": [
+      "Telugu",
+      "English",
+      "Hindi"
+    ],
+    "hourly_rate": 270,
+    "profile_image": "https://randomuser.me/api/portraits/men/20.jpg",
+    "description": "Safe, non-smoking chauffeur with clean records for outstation trips, manual, and executive sedan driving.",
+    "skills": [
+      "Driving",
+      "Manual Transmissions",
+      "Outstation Trips",
+      "Automatic Transmissions"
+    ],
+    "created_at": "2025-06-18T12:00:00Z"
+  },
+  {
+    "id": "worker-112",
+    "full_name": "Roshan Rathore",
+    "phone_number": "+919187909180",
+    "profession": "Driver",
+    "category": "Drivers",
+    "city": "Patna",
+    "area": "Kankarbagh",
+    "years_of_experience": 12,
+    "rating": 3.6,
+    "total_reviews": 263,
+    "availability_status": "Available",
+    "verification_status": "Verified",
+    "languages": [
+      "Hindi",
+      "Bhojpuri",
+      "English"
+    ],
+    "hourly_rate": 220,
+    "profile_image": "https://randomuser.me/api/portraits/men/6.jpg",
+    "description": "Safe, non-smoking chauffeur with clean records for outstation trips, manual, and executive sedan driving.",
+    "skills": [
+      "Manual Transmissions",
+      "Driving",
+      "Outstation Trips",
+      "Automatic Transmissions"
+    ],
+    "created_at": "2025-12-12T12:00:00Z"
+  },
+  {
+    "id": "worker-113",
+    "full_name": "Seema Yadav",
+    "phone_number": "+919485636710",
+    "profession": "Driver",
+    "category": "Drivers",
+    "city": "Delhi",
+    "area": "Karol Bagh",
+    "years_of_experience": 3,
+    "rating": 4.3,
+    "total_reviews": 343,
+    "availability_status": "Busy",
+    "verification_status": "Verified",
+    "languages": [
+      "Hindi",
+      "English"
+    ],
+    "hourly_rate": 360,
+    "profile_image": "https://randomuser.me/api/portraits/women/6.jpg",
+    "description": "Punctual, reliable driver experienced in luxury SUVs, night travels, and heavy traffic commute management.",
+    "skills": [
+      "Manual Transmissions",
+      "Automatic Transmissions",
+      "Outstation Trips",
+      "Driving"
+    ],
+    "created_at": "2025-10-26T12:00:00Z"
+  },
+  {
+    "id": "worker-114",
+    "full_name": "Tarun Shetty",
+    "phone_number": "+919441600988",
+    "profession": "Driver",
+    "category": "Drivers",
+    "city": "Mumbai",
+    "area": "Bandra",
+    "years_of_experience": 15,
+    "rating": 4.8,
+    "total_reviews": 297,
+    "availability_status": "Offline",
+    "verification_status": "Verified",
+    "languages": [
+      "Marathi",
+      "Hindi",
+      "English"
+    ],
+    "hourly_rate": 340,
+    "profile_image": "https://randomuser.me/api/portraits/men/7.jpg",
+    "description": "Safe, non-smoking chauffeur with clean records for outstation trips, manual, and executive sedan driving.",
+    "skills": [
+      "Driving",
+      "Outstation Trips",
+      "Automatic Transmissions",
+      "Manual Transmissions"
+    ],
+    "created_at": "2025-05-07T12:00:00Z"
+  },
+  {
+    "id": "worker-115",
+    "full_name": "Tarun Iyer",
+    "phone_number": "+919445719155",
+    "profession": "Driver",
+    "category": "Drivers",
+    "city": "Bangalore",
+    "area": "Koramangala",
+    "years_of_experience": 2,
+    "rating": 4.9,
+    "total_reviews": 194,
+    "availability_status": "Busy",
+    "verification_status": "Unverified",
+    "languages": [
+      "Kannada",
+      "English",
+      "Hindi"
+    ],
+    "hourly_rate": 200,
+    "profile_image": "https://randomuser.me/api/portraits/men/43.jpg",
+    "description": "Professional driver providing corporate pickup, long-distance trip hosting, and temporary family transit.",
+    "skills": [
+      "Automatic Transmissions",
+      "Outstation Trips",
+      "Manual Transmissions",
+      "Driving"
+    ],
+    "created_at": "2025-05-08T12:00:00Z"
+  },
+  {
+    "id": "worker-116",
+    "full_name": "Neha Sharma",
+    "phone_number": "+919928487492",
+    "profession": "AC Repair Technician",
+    "category": "AC Repair",
+    "city": "Kolkata",
+    "area": "Park Street",
+    "years_of_experience": 7,
+    "rating": 4.5,
+    "total_reviews": 444,
+    "availability_status": "Available",
+    "verification_status": "Verified",
+    "languages": [
+      "Bengali",
+      "Hindi",
+      "English"
+    ],
+    "hourly_rate": 630,
+    "profile_image": "https://randomuser.me/api/portraits/women/10.jpg",
+    "description": "Trained cooling systems expert providing AC filter cleaning, deep gas charging, and swift circuit repairs.",
+    "skills": [
+      "AC Installation",
+      "Gas Refilling",
+      "Filter Cleaning",
+      "Compressor Fixing"
+    ],
+    "created_at": "2025-04-14T12:00:00Z"
+  },
+  {
+    "id": "worker-117",
+    "full_name": "Sangeeta Nair",
+    "phone_number": "+919127285107",
+    "profession": "AC Repair Technician",
+    "category": "AC Repair",
+    "city": "Chennai",
+    "area": "T. Nagar",
+    "years_of_experience": 1,
+    "rating": 4.1,
+    "total_reviews": 13,
+    "availability_status": "Available",
+    "verification_status": "Unverified",
+    "languages": [
+      "Tamil",
+      "English",
+      "Hindi"
+    ],
+    "hourly_rate": 680,
+    "profile_image": "https://randomuser.me/api/portraits/women/31.jpg",
+    "description": "Inverter AC maintenance cardholder focusing on smart temperature calibrations and compressor repairs.",
+    "skills": [
+      "Compressor Fixing",
+      "AC Installation",
+      "Gas Refilling",
+      "Filter Cleaning"
+    ],
+    "created_at": "2025-07-20T12:00:00Z"
+  },
+  {
+    "id": "worker-118",
+    "full_name": "Kavita Choudhury",
+    "phone_number": "+919608727883",
+    "profession": "AC Repair Technician",
+    "category": "AC Repair",
+    "city": "Lucknow",
+    "area": "Gomti Nagar",
+    "years_of_experience": 4,
+    "rating": 4.8,
+    "total_reviews": 454,
+    "availability_status": "Available",
+    "verification_status": "Unverified",
+    "languages": [
+      "Hindi",
+      "Urdu",
+      "English"
+    ],
+    "hourly_rate": 680,
+    "profile_image": "https://randomuser.me/api/portraits/women/45.jpg",
+    "description": "Inverter AC maintenance cardholder focusing on smart temperature calibrations and compressor repairs.",
+    "skills": [
+      "Filter Cleaning",
+      "Compressor Fixing",
+      "Gas Refilling",
+      "AC Installation"
+    ],
+    "created_at": "2025-12-12T12:00:00Z"
+  },
+  {
+    "id": "worker-119",
+    "full_name": "Abhay Hegde",
+    "phone_number": "+919524314366",
+    "profession": "AC Repair Technician",
+    "category": "AC Repair",
+    "city": "Ranchi",
+    "area": "Kanke Road",
+    "years_of_experience": 5,
+    "rating": 3.8,
+    "total_reviews": 168,
+    "availability_status": "Available",
+    "verification_status": "Verified",
+    "languages": [
+      "Hindi",
+      "English"
+    ],
+    "hourly_rate": 560,
+    "profile_image": "https://randomuser.me/api/portraits/men/5.jpg",
+    "description": "Inverter AC maintenance cardholder focusing on smart temperature calibrations and compressor repairs.",
+    "skills": [
+      "Compressor Fixing",
+      "AC Installation",
+      "Filter Cleaning",
+      "Gas Refilling"
+    ],
+    "created_at": "2025-12-02T12:00:00Z"
+  },
+  {
+    "id": "worker-120",
+    "full_name": "Jitendra Chauhan",
+    "phone_number": "+919393308371",
+    "profession": "AC Repair Technician",
+    "category": "AC Repair",
+    "city": "Pune",
+    "area": "Kothrud",
+    "years_of_experience": 17,
+    "rating": 3.9,
+    "total_reviews": 286,
+    "availability_status": "Busy",
+    "verification_status": "Verified",
+    "languages": [
+      "Marathi",
+      "Hindi",
+      "English"
+    ],
+    "hourly_rate": 670,
+    "profile_image": "https://randomuser.me/api/portraits/men/24.jpg",
+    "description": "AC installer and service executive with clean residential work manners and genuine component sourcing.",
+    "skills": [
+      "Compressor Fixing",
+      "Filter Cleaning",
+      "Gas Refilling",
+      "AC Installation"
+    ],
+    "created_at": "2025-03-24T12:00:00Z"
+  },
+  {
+    "id": "worker-121",
+    "full_name": "Sharda Reddy",
+    "phone_number": "+919919810238",
+    "profession": "Carpenter",
+    "category": "Carpenters",
+    "city": "Hyderabad",
+    "area": "Gachibowli",
+    "years_of_experience": 13,
+    "rating": 4.8,
+    "total_reviews": 408,
+    "availability_status": "Available",
+    "verification_status": "Unverified",
+    "languages": [
+      "Telugu",
+      "English",
+      "Hindi"
+    ],
+    "hourly_rate": 570,
+    "profile_image": "https://randomuser.me/api/portraits/women/45.jpg",
+    "description": "Traditional woodworker specialized in custom tables, modular partition alignments, and hinge updates.",
+    "skills": [
+      "Door Hinge Fixing",
+      "Wooden Polishing",
+      "Furniture Repair",
+      "Cabinet Installation"
+    ],
+    "created_at": "2025-06-12T12:00:00Z"
+  },
+  {
+    "id": "worker-122",
+    "full_name": "Mukesh Mishra",
+    "phone_number": "+919056333576",
+    "profession": "Carpenter",
+    "category": "Carpenters",
+    "city": "Patna",
+    "area": "Rajendra Nagar",
+    "years_of_experience": 7,
+    "rating": 3.6,
+    "total_reviews": 352,
+    "availability_status": "Available",
+    "verification_status": "Verified",
+    "languages": [
+      "Hindi",
+      "Bhojpuri",
+      "English"
+    ],
+    "hourly_rate": 380,
+    "profile_image": "https://randomuser.me/api/portraits/men/9.jpg",
+    "description": "Traditional woodworker specialized in custom tables, modular partition alignments, and hinge updates.",
+    "skills": [
+      "Cabinet Installation",
+      "Furniture Repair",
+      "Door Hinge Fixing",
+      "Wooden Polishing"
+    ],
+    "created_at": "2025-03-02T12:00:00Z"
+  },
+  {
+    "id": "worker-123",
+    "full_name": "Mahendra Jadhav",
+    "phone_number": "+919678947614",
+    "profession": "Carpenter",
+    "category": "Carpenters",
+    "city": "Delhi",
+    "area": "Saket",
+    "years_of_experience": 7,
+    "rating": 4.3,
+    "total_reviews": 216,
+    "availability_status": "Available",
+    "verification_status": "Verified",
+    "languages": [
+      "Hindi",
+      "English"
+    ],
+    "hourly_rate": 650,
+    "profile_image": "https://randomuser.me/api/portraits/men/37.jpg",
+    "description": "Reliable carpentry specialist dealing in couch frame fixes, bed structural designs, and locking adjustments.",
+    "skills": [
+      "Furniture Repair",
+      "Door Hinge Fixing",
+      "Wooden Polishing",
+      "Cabinet Installation"
+    ],
+    "created_at": "2025-01-21T12:00:00Z"
+  },
+  {
+    "id": "worker-124",
+    "full_name": "Rekha Bala",
+    "phone_number": "+919516712342",
+    "profession": "Carpenter",
+    "category": "Carpenters",
+    "city": "Mumbai",
+    "area": "Juhu",
+    "years_of_experience": 13,
+    "rating": 4.8,
+    "total_reviews": 69,
+    "availability_status": "Available",
+    "verification_status": "Verified",
+    "languages": [
+      "Marathi",
+      "Hindi",
+      "English"
+    ],
+    "hourly_rate": 380,
+    "profile_image": "https://randomuser.me/api/portraits/women/40.jpg",
+    "description": "Traditional woodworker specialized in custom tables, modular partition alignments, and hinge updates.",
+    "skills": [
+      "Furniture Repair",
+      "Wooden Polishing",
+      "Cabinet Installation",
+      "Door Hinge Fixing"
+    ],
+    "created_at": "2025-11-18T12:00:00Z"
+  },
+  {
+    "id": "worker-125",
+    "full_name": "Ritu Tambe",
+    "phone_number": "+919172460476",
+    "profession": "Carpenter",
+    "category": "Carpenters",
+    "city": "Bangalore",
+    "area": "Whitefield",
+    "years_of_experience": 14,
+    "rating": 4.4,
+    "total_reviews": 101,
+    "availability_status": "Available",
+    "verification_status": "Verified",
+    "languages": [
+      "Kannada",
+      "English",
+      "Hindi"
+    ],
+    "hourly_rate": 440,
+    "profile_image": "https://randomuser.me/api/portraits/women/14.jpg",
+    "description": "Reliable carpentry specialist dealing in couch frame fixes, bed structural designs, and locking adjustments.",
+    "skills": [
+      "Furniture Repair",
+      "Door Hinge Fixing",
+      "Wooden Polishing",
+      "Cabinet Installation"
+    ],
+    "created_at": "2025-03-20T12:00:00Z"
+  },
+  {
+    "id": "worker-126",
+    "full_name": "Nitin Jadhav",
+    "phone_number": "+919621285184",
+    "profession": "Painter",
+    "category": "Painters",
+    "city": "Kolkata",
+    "area": "Gariahat",
+    "years_of_experience": 4,
+    "rating": 4.4,
+    "total_reviews": 454,
+    "availability_status": "Available",
+    "verification_status": "Verified",
+    "languages": [
+      "Bengali",
+      "Hindi",
+      "English"
+    ],
+    "hourly_rate": 400,
+    "profile_image": "https://randomuser.me/api/portraits/men/41.jpg",
+    "description": "Waterproofing expert paint contractor doing clean layouts, safe scaffolding painting, and damp solutions.",
+    "skills": [
+      "Wall Putty Application",
+      "Texture Finish",
+      "Wall Painting",
+      "Waterproofing Painting"
+    ],
+    "created_at": "2025-03-01T12:00:00Z"
+  },
+  {
+    "id": "worker-127",
+    "full_name": "Vicky Yadav",
+    "phone_number": "+919556568314",
+    "profession": "Painter",
+    "category": "Painters",
+    "city": "Chennai",
+    "area": "Mylapore",
+    "years_of_experience": 4,
+    "rating": 4.9,
+    "total_reviews": 199,
+    "availability_status": "Available",
+    "verification_status": "Verified",
+    "languages": [
+      "Tamil",
+      "English",
+      "Hindi"
+    ],
+    "hourly_rate": 390,
+    "profile_image": "https://randomuser.me/api/portraits/men/26.jpg",
+    "description": "Experienced home decor paint artist delivering clean brush strokes, dust-free paint jobs, and low-VOC work.",
+    "skills": [
+      "Waterproofing Painting",
+      "Wall Putty Application",
+      "Texture Finish",
+      "Wall Painting"
+    ],
+    "created_at": "2025-09-28T12:00:00Z"
+  },
+  {
+    "id": "worker-128",
+    "full_name": "Sanjay Chauhan",
+    "phone_number": "+919081620546",
+    "profession": "Painter",
+    "category": "Painters",
+    "city": "Lucknow",
+    "area": "Aliganj",
+    "years_of_experience": 13,
+    "rating": 4.5,
+    "total_reviews": 83,
+    "availability_status": "Available",
+    "verification_status": "Unverified",
+    "languages": [
+      "Hindi",
+      "Urdu",
+      "English"
+    ],
+    "hourly_rate": 280,
+    "profile_image": "https://randomuser.me/api/portraits/men/7.jpg",
+    "description": "Experienced home decor paint artist delivering clean brush strokes, dust-free paint jobs, and low-VOC work.",
+    "skills": [
+      "Waterproofing Painting",
+      "Wall Painting",
+      "Texture Finish",
+      "Wall Putty Application"
+    ],
+    "created_at": "2025-05-22T12:00:00Z"
+  },
+  {
+    "id": "worker-129",
+    "full_name": "Manoj Chand",
+    "phone_number": "+919205170156",
+    "profession": "Painter",
+    "category": "Painters",
+    "city": "Ranchi",
+    "area": "Doranda",
+    "years_of_experience": 10,
+    "rating": 4.2,
+    "total_reviews": 364,
+    "availability_status": "Available",
+    "verification_status": "Verified",
+    "languages": [
+      "Hindi",
+      "English"
+    ],
+    "hourly_rate": 290,
+    "profile_image": "https://randomuser.me/api/portraits/men/17.jpg",
+    "description": "Experienced home decor paint artist delivering clean brush strokes, dust-free paint jobs, and low-VOC work.",
+    "skills": [
+      "Wall Painting",
+      "Texture Finish",
+      "Waterproofing Painting",
+      "Wall Putty Application"
+    ],
+    "created_at": "2025-11-04T12:00:00Z"
+  },
+  {
+    "id": "worker-130",
+    "full_name": "Gagan Rathore",
+    "phone_number": "+919226081328",
+    "profession": "Painter",
+    "category": "Painters",
+    "city": "Pune",
+    "area": "Kalyani Nagar",
+    "years_of_experience": 17,
+    "rating": 4.2,
+    "total_reviews": 176,
+    "availability_status": "Offline",
+    "verification_status": "Verified",
+    "languages": [
+      "Marathi",
+      "Hindi",
+      "English"
+    ],
+    "hourly_rate": 460,
+    "profile_image": "https://randomuser.me/api/portraits/men/32.jpg",
+    "description": "Waterproofing expert paint contractor doing clean layouts, safe scaffolding painting, and damp solutions.",
+    "skills": [
+      "Waterproofing Painting",
+      "Wall Painting",
+      "Texture Finish",
+      "Wall Putty Application"
+    ],
+    "created_at": "2025-03-24T12:00:00Z"
+  },
+  {
+    "id": "worker-131",
+    "full_name": "Meena Pandey",
+    "phone_number": "+919763242452",
+    "profession": "Mechanic",
+    "category": "Mechanics",
+    "city": "Hyderabad",
+    "area": "Kukatpally",
+    "years_of_experience": 5,
+    "rating": 4.5,
+    "total_reviews": 323,
+    "availability_status": "Busy",
+    "verification_status": "Verified",
+    "languages": [
+      "Telugu",
+      "English",
+      "Hindi"
+    ],
+    "hourly_rate": 400,
+    "profile_image": "https://randomuser.me/api/portraits/women/5.jpg",
+    "description": "Senior automotive mechanic dealing in engine overhauls, diagnostic tests, and brake replacements.",
+    "skills": [
+      "Car Servicing",
+      "Clutch Replacement",
+      "Brake Overhauling",
+      "Engine Tuning"
+    ],
+    "created_at": "2025-04-15T12:00:00Z"
+  },
+  {
+    "id": "worker-132",
+    "full_name": "Vivek Menon",
+    "phone_number": "+919267178933",
+    "profession": "Mechanic",
+    "category": "Mechanics",
+    "city": "Patna",
+    "area": "Bailey Road",
+    "years_of_experience": 8,
+    "rating": 3.7,
+    "total_reviews": 345,
+    "availability_status": "Available",
+    "verification_status": "Verified",
+    "languages": [
+      "Hindi",
+      "Bhojpuri",
+      "English"
+    ],
+    "hourly_rate": 490,
+    "profile_image": "https://randomuser.me/api/portraits/men/41.jpg",
+    "description": "Car service specialist dealing with dual-clutch boxes, suspension tuning, and complete health checks.",
+    "skills": [
+      "Engine Tuning",
+      "Car Servicing",
+      "Brake Overhauling",
+      "Clutch Replacement"
+    ],
+    "created_at": "2025-04-06T12:00:00Z"
+  },
+  {
+    "id": "worker-133",
+    "full_name": "Surendra Tripathi",
+    "phone_number": "+919625832491",
+    "profession": "Mechanic",
+    "category": "Mechanics",
+    "city": "Delhi",
+    "area": "Lajpat Nagar",
+    "years_of_experience": 18,
+    "rating": 4.9,
+    "total_reviews": 190,
+    "availability_status": "Offline",
+    "verification_status": "Unverified",
+    "languages": [
+      "Hindi",
+      "English"
+    ],
+    "hourly_rate": 420,
+    "profile_image": "https://randomuser.me/api/portraits/men/2.jpg",
+    "description": "Car service specialist dealing with dual-clutch boxes, suspension tuning, and complete health checks.",
+    "skills": [
+      "Clutch Replacement",
+      "Car Servicing",
+      "Brake Overhauling",
+      "Engine Tuning"
+    ],
+    "created_at": "2025-05-06T12:00:00Z"
+  },
+  {
+    "id": "worker-134",
+    "full_name": "Rashmi Jadhav",
+    "phone_number": "+919873412719",
+    "profession": "Mechanic",
+    "category": "Mechanics",
+    "city": "Mumbai",
+    "area": "Colaba",
+    "years_of_experience": 4,
+    "rating": 4.5,
+    "total_reviews": 429,
+    "availability_status": "Available",
+    "verification_status": "Verified",
+    "languages": [
+      "Marathi",
+      "Hindi",
+      "English"
+    ],
+    "hourly_rate": 350,
+    "profile_image": "https://randomuser.me/api/portraits/women/48.jpg",
+    "description": "Car service specialist dealing with dual-clutch boxes, suspension tuning, and complete health checks.",
+    "skills": [
+      "Clutch Replacement",
+      "Brake Overhauling",
+      "Engine Tuning",
+      "Car Servicing"
+    ],
+    "created_at": "2025-04-19T12:00:00Z"
+  },
+  {
+    "id": "worker-135",
+    "full_name": "Supriya Sen",
+    "phone_number": "+919008898154",
+    "profession": "Mechanic",
+    "category": "Mechanics",
+    "city": "Bangalore",
+    "area": "Jayanagar",
+    "years_of_experience": 18,
+    "rating": 4,
+    "total_reviews": 37,
+    "availability_status": "Offline",
+    "verification_status": "Unverified",
+    "languages": [
+      "Kannada",
+      "English",
+      "Hindi"
+    ],
+    "hourly_rate": 320,
+    "profile_image": "https://randomuser.me/api/portraits/women/44.jpg",
+    "description": "Professional garage mechanic seasoned in general diesel and petrol engine care with certified skills.",
+    "skills": [
+      "Brake Overhauling",
+      "Car Servicing",
+      "Engine Tuning",
+      "Clutch Replacement"
+    ],
+    "created_at": "2025-06-19T12:00:00Z"
+  },
+  {
+    "id": "worker-136",
+    "full_name": "Dinesh Soni",
+    "phone_number": "+919603224360",
+    "profession": "Tutor",
+    "category": "Tutors",
+    "city": "Kolkata",
+    "area": "New Town",
+    "years_of_experience": 15,
+    "rating": 3.9,
+    "total_reviews": 168,
+    "availability_status": "Available",
+    "verification_status": "Verified",
+    "languages": [
+      "Bengali",
+      "Hindi",
+      "English"
+    ],
+    "hourly_rate": 910,
+    "profile_image": "https://randomuser.me/api/portraits/men/31.jpg",
+    "description": "Passionate Mathematics tutor helping secondary school youngsters with high-scoring preparation methods.",
+    "skills": [
+      "Math Coaching",
+      "Science Tutoring",
+      "Exam Preparation",
+      "K-12 Syllabus Guidance"
+    ],
+    "created_at": "2025-01-21T12:00:00Z"
+  },
+  {
+    "id": "worker-137",
+    "full_name": "Pankaj Mehta",
+    "phone_number": "+919884043806",
+    "profession": "Tutor",
+    "category": "Tutors",
+    "city": "Chennai",
+    "area": "Velachery",
+    "years_of_experience": 7,
+    "rating": 4.2,
+    "total_reviews": 320,
+    "availability_status": "Available",
+    "verification_status": "Unverified",
+    "languages": [
+      "Tamil",
+      "English",
+      "Hindi"
+    ],
+    "hourly_rate": 1280,
+    "profile_image": "https://randomuser.me/api/portraits/men/11.jpg",
+    "description": "Passionate Mathematics tutor helping secondary school youngsters with high-scoring preparation methods.",
+    "skills": [
+      "Exam Preparation",
+      "Science Tutoring",
+      "K-12 Syllabus Guidance",
+      "Math Coaching"
+    ],
+    "created_at": "2025-09-07T12:00:00Z"
+  },
+  {
+    "id": "worker-138",
+    "full_name": "Mahendra Singh",
+    "phone_number": "+919543391526",
+    "profession": "Tutor",
+    "category": "Tutors",
+    "city": "Lucknow",
+    "area": "Aminabad",
+    "years_of_experience": 20,
+    "rating": 4.4,
+    "total_reviews": 241,
+    "availability_status": "Available",
+    "verification_status": "Verified",
+    "languages": [
+      "Hindi",
+      "Urdu",
+      "English"
+    ],
+    "hourly_rate": 680,
+    "profile_image": "https://randomuser.me/api/portraits/men/38.jpg",
+    "description": "Passionate Mathematics tutor helping secondary school youngsters with high-scoring preparation methods.",
+    "skills": [
+      "K-12 Syllabus Guidance",
+      "Exam Preparation",
+      "Science Tutoring",
+      "Math Coaching"
+    ],
+    "created_at": "2025-09-05T12:00:00Z"
+  },
+  {
+    "id": "worker-139",
+    "full_name": "Roshan Prasad",
+    "phone_number": "+919599095698",
+    "profession": "Tutor",
+    "category": "Tutors",
+    "city": "Ranchi",
+    "area": "Kokar",
+    "years_of_experience": 13,
+    "rating": 3.7,
+    "total_reviews": 38,
+    "availability_status": "Busy",
+    "verification_status": "Verified",
+    "languages": [
+      "Hindi",
+      "English"
+    ],
+    "hourly_rate": 1240,
+    "profile_image": "https://randomuser.me/api/portraits/men/9.jpg",
+    "description": "Home tuition expert offering child-friendly teaching approaches, weekly test assessments, and revision plans.",
+    "skills": [
+      "Exam Preparation",
+      "Math Coaching",
+      "Science Tutoring",
+      "K-12 Syllabus Guidance"
+    ],
+    "created_at": "2025-04-19T12:00:00Z"
+  },
+  {
+    "id": "worker-140",
+    "full_name": "Geeta Kar",
+    "phone_number": "+919333151699",
+    "profession": "Tutor",
+    "category": "Tutors",
+    "city": "Pune",
+    "area": "Viman Nagar",
+    "years_of_experience": 18,
+    "rating": 4.2,
+    "total_reviews": 495,
+    "availability_status": "Busy",
+    "verification_status": "Verified",
+    "languages": [
+      "Marathi",
+      "Hindi",
+      "English"
+    ],
+    "hourly_rate": 860,
+    "profile_image": "https://randomuser.me/api/portraits/women/32.jpg",
+    "description": "Home tuition expert offering child-friendly teaching approaches, weekly test assessments, and revision plans.",
+    "skills": [
+      "Math Coaching",
+      "Science Tutoring",
+      "Exam Preparation",
+      "K-12 Syllabus Guidance"
+    ],
+    "created_at": "2025-03-08T12:00:00Z"
+  },
+  {
+    "id": "worker-141",
+    "full_name": "Dolly Rathore",
+    "phone_number": "+919955683788",
+    "profession": "Photographer",
+    "category": "Photographers",
+    "city": "Hyderabad",
+    "area": "Jubileehills",
+    "years_of_experience": 16,
+    "rating": 4.2,
+    "total_reviews": 327,
+    "availability_status": "Available",
+    "verification_status": "Verified",
+    "languages": [
+      "Telugu",
+      "English",
+      "Hindi"
+    ],
+    "hourly_rate": 1500,
+    "profile_image": "https://randomuser.me/api/portraits/women/1.jpg",
+    "description": "Cinematographic visual creator covering business seminars, baby shoots, and high-contrast digital graphics.",
+    "skills": [
+      "Photo Editing",
+      "Event Coverage",
+      "Portrait Shoot",
+      "Photography"
+    ],
+    "created_at": "2025-07-20T12:00:00Z"
+  },
+  {
+    "id": "worker-142",
+    "full_name": "Dev Iyer",
+    "phone_number": "+919592351085",
+    "profession": "Photographer",
+    "category": "Photographers",
+    "city": "Patna",
+    "area": "Exhibition Road",
+    "years_of_experience": 9,
+    "rating": 3.8,
+    "total_reviews": 253,
+    "availability_status": "Offline",
+    "verification_status": "Verified",
+    "languages": [
+      "Hindi",
+      "Bhojpuri",
+      "English"
+    ],
+    "hourly_rate": 1290,
+    "profile_image": "https://randomuser.me/api/portraits/men/4.jpg",
+    "description": "Cinematographic visual creator covering business seminars, baby shoots, and high-contrast digital graphics.",
+    "skills": [
+      "Event Coverage",
+      "Photo Editing",
+      "Portrait Shoot",
+      "Photography"
+    ],
+    "created_at": "2025-01-17T12:00:00Z"
+  },
+  {
+    "id": "worker-143",
+    "full_name": "Vivek Gupta",
+    "phone_number": "+919064409461",
+    "profession": "Photographer",
+    "category": "Photographers",
+    "city": "Delhi",
+    "area": "Dwarka",
+    "years_of_experience": 13,
+    "rating": 4.1,
+    "total_reviews": 41,
+    "availability_status": "Available",
+    "verification_status": "Verified",
+    "languages": [
+      "Hindi",
+      "English"
+    ],
+    "hourly_rate": 1330,
+    "profile_image": "https://randomuser.me/api/portraits/men/48.jpg",
+    "description": "Cinematographic visual creator covering business seminars, baby shoots, and high-contrast digital graphics.",
+    "skills": [
+      "Photography",
+      "Photo Editing",
+      "Event Coverage",
+      "Portrait Shoot"
+    ],
+    "created_at": "2025-04-02T12:00:00Z"
+  },
+  {
+    "id": "worker-144",
+    "full_name": "Preeti Reddy",
+    "phone_number": "+919606015735",
+    "profession": "Photographer",
+    "category": "Photographers",
+    "city": "Mumbai",
+    "area": "Dadar",
+    "years_of_experience": 12,
+    "rating": 4.4,
+    "total_reviews": 158,
+    "availability_status": "Offline",
+    "verification_status": "Verified",
+    "languages": [
+      "Marathi",
+      "Hindi",
+      "English"
+    ],
+    "hourly_rate": 1950,
+    "profile_image": "https://randomuser.me/api/portraits/women/5.jpg",
+    "description": "Freelance digital photographer specializing in fashion portfolios, candid photography, and editing.",
+    "skills": [
+      "Photography",
+      "Event Coverage",
+      "Photo Editing",
+      "Portrait Shoot"
+    ],
+    "created_at": "2025-06-04T12:00:00Z"
+  },
+  {
+    "id": "worker-145",
+    "full_name": "Gagan Bhat",
+    "phone_number": "+919014881174",
+    "profession": "Photographer",
+    "category": "Photographers",
+    "city": "Bangalore",
+    "area": "Marathahalli",
+    "years_of_experience": 13,
+    "rating": 4.2,
+    "total_reviews": 407,
+    "availability_status": "Offline",
+    "verification_status": "Verified",
+    "languages": [
+      "Kannada",
+      "English",
+      "Hindi"
+    ],
+    "hourly_rate": 1960,
+    "profile_image": "https://randomuser.me/api/portraits/men/11.jpg",
+    "description": "Freelance digital photographer specializing in fashion portfolios, candid photography, and editing.",
+    "skills": [
+      "Event Coverage",
+      "Photo Editing",
+      "Portrait Shoot",
+      "Photography"
+    ],
+    "created_at": "2025-04-05T12:00:00Z"
+  },
+  {
+    "id": "worker-146",
+    "full_name": "Swati Tiwari",
+    "phone_number": "+919565852639",
+    "profession": "Delivery Worker",
+    "category": "Delivery Workers",
+    "city": "Kolkata",
+    "area": "Howrah",
+    "years_of_experience": 13,
+    "rating": 3.7,
+    "total_reviews": 350,
+    "availability_status": "Busy",
+    "verification_status": "Verified",
+    "languages": [
+      "Bengali",
+      "Hindi",
+      "English"
+    ],
+    "hourly_rate": 210,
+    "profile_image": "https://randomuser.me/api/portraits/women/32.jpg",
+    "description": "Swift delivery partner with clean route navigation, smart app driving, and careful package handling.",
+    "skills": [
+      "Route Navigation",
+      "Timely Shipments",
+      "Package Handling",
+      "Quick Delivery"
+    ],
+    "created_at": "2025-01-09T12:00:00Z"
+  },
+  {
+    "id": "worker-147",
+    "full_name": "Nisha Pillai",
+    "phone_number": "+919781564774",
+    "profession": "Delivery Worker",
+    "category": "Delivery Workers",
+    "city": "Chennai",
+    "area": "Anna Nagar",
+    "years_of_experience": 13,
+    "rating": 4.6,
+    "total_reviews": 164,
+    "availability_status": "Busy",
+    "verification_status": "Verified",
+    "languages": [
+      "Tamil",
+      "English",
+      "Hindi"
+    ],
+    "hourly_rate": 230,
+    "profile_image": "https://randomuser.me/api/portraits/women/31.jpg",
+    "description": "Punctual delivery associate with extensive locality knowledge for express food and package dispatching.",
+    "skills": [
+      "Quick Delivery",
+      "Package Handling",
+      "Route Navigation",
+      "Timely Shipments"
+    ],
+    "created_at": "2025-12-14T12:00:00Z"
+  },
+  {
+    "id": "worker-148",
+    "full_name": "Gaurav Reddy",
+    "phone_number": "+919883078965",
+    "profession": "Delivery Worker",
+    "category": "Delivery Workers",
+    "city": "Lucknow",
+    "area": "Indira Nagar",
+    "years_of_experience": 12,
+    "rating": 4.3,
+    "total_reviews": 115,
+    "availability_status": "Available",
+    "verification_status": "Verified",
+    "languages": [
+      "Hindi",
+      "Urdu",
+      "English"
+    ],
+    "hourly_rate": 130,
+    "profile_image": "https://randomuser.me/api/portraits/men/46.jpg",
+    "description": "Punctual delivery associate with extensive locality knowledge for express food and package dispatching.",
+    "skills": [
+      "Timely Shipments",
+      "Route Navigation",
+      "Package Handling",
+      "Quick Delivery"
+    ],
+    "created_at": "2025-02-02T12:00:00Z"
+  },
+  {
+    "id": "worker-149",
+    "full_name": "Meena Soni",
+    "phone_number": "+919954218129",
+    "profession": "Delivery Worker",
+    "category": "Delivery Workers",
+    "city": "Ranchi",
+    "area": "Morabadi",
+    "years_of_experience": 4,
+    "rating": 4.1,
+    "total_reviews": 64,
+    "availability_status": "Available",
+    "verification_status": "Verified",
+    "languages": [
+      "Hindi",
+      "English"
+    ],
+    "hourly_rate": 170,
+    "profile_image": "https://randomuser.me/api/portraits/women/32.jpg",
+    "description": "Swift delivery partner with clean route navigation, smart app driving, and careful package handling.",
+    "skills": [
+      "Package Handling",
+      "Timely Shipments",
+      "Quick Delivery",
+      "Route Navigation"
+    ],
+    "created_at": "2025-11-27T12:00:00Z"
+  },
+  {
+    "id": "worker-150",
+    "full_name": "Roshan Kapoor",
+    "phone_number": "+919232654242",
+    "profession": "Delivery Worker",
+    "category": "Delivery Workers",
+    "city": "Pune",
+    "area": "Baner",
+    "years_of_experience": 4,
+    "rating": 4.2,
+    "total_reviews": 284,
+    "availability_status": "Offline",
+    "verification_status": "Verified",
+    "languages": [
+      "Marathi",
+      "Hindi",
+      "English"
+    ],
+    "hourly_rate": 240,
+    "profile_image": "https://randomuser.me/api/portraits/men/2.jpg",
+    "description": "Reliable logistics delivery courier assuring item protection, prompt delivery commitments, and card payments.",
+    "skills": [
+      "Quick Delivery",
+      "Package Handling",
+      "Route Navigation",
+      "Timely Shipments"
+    ],
+    "created_at": "2025-10-11T12:00:00Z"
+  },
+  {
+    "id": "worker-151",
+    "full_name": "Vandana Bala",
+    "phone_number": "+919108331545",
+    "profession": "House Cleaner",
+    "category": "House Cleaners",
+    "city": "Hyderabad",
+    "area": "Ameerpet",
+    "years_of_experience": 3,
+    "rating": 4.3,
+    "total_reviews": 212,
+    "availability_status": "Available",
+    "verification_status": "Verified",
+    "languages": [
+      "Telugu",
+      "English",
+      "Hindi"
+    ],
+    "hourly_rate": 190,
+    "profile_image": "https://randomuser.me/api/portraits/women/34.jpg",
+    "description": "Thorough home cleaning associate for post-renovation cleaning, kitchen deep sweeps, and bathroom sanitization.",
+    "skills": [
+      "Kitchen Chimney Cleaning",
+      "Dusting Services",
+      "Floor Mopping",
+      "Deep Cleaning"
+    ],
+    "created_at": "2025-05-27T12:00:00Z"
+  },
+  {
+    "id": "worker-152",
+    "full_name": "Sunil Kumar",
+    "phone_number": "+919081916851",
+    "profession": "House Cleaner",
+    "category": "House Cleaners",
+    "city": "Patna",
+    "area": "Anisabad",
+    "years_of_experience": 7,
+    "rating": 3.9,
+    "total_reviews": 199,
+    "availability_status": "Busy",
+    "verification_status": "Verified",
+    "languages": [
+      "Hindi",
+      "Bhojpuri",
+      "English"
+    ],
+    "hourly_rate": 280,
+    "profile_image": "https://randomuser.me/api/portraits/men/29.jpg",
+    "description": "Professional house cleaner offering eco-friendly deep cleaning, floor sanitizing, and fine dusting.",
+    "skills": [
+      "Deep Cleaning",
+      "Floor Mopping",
+      "Dusting Services",
+      "Kitchen Chimney Cleaning"
+    ],
+    "created_at": "2025-06-25T12:00:00Z"
+  },
+  {
+    "id": "worker-153",
+    "full_name": "Roshan Kulkarni",
+    "phone_number": "+919327227603",
+    "profession": "House Cleaner",
+    "category": "House Cleaners",
+    "city": "Delhi",
+    "area": "Rohini",
+    "years_of_experience": 5,
+    "rating": 3.5,
+    "total_reviews": 316,
+    "availability_status": "Available",
+    "verification_status": "Verified",
+    "languages": [
+      "Hindi",
+      "English"
+    ],
+    "hourly_rate": 170,
+    "profile_image": "https://randomuser.me/api/portraits/men/37.jpg",
+    "description": "Professional house cleaner offering eco-friendly deep cleaning, floor sanitizing, and fine dusting.",
+    "skills": [
+      "Deep Cleaning",
+      "Floor Mopping",
+      "Dusting Services",
+      "Kitchen Chimney Cleaning"
+    ],
+    "created_at": "2025-10-26T12:00:00Z"
+  },
+  {
+    "id": "worker-154",
+    "full_name": "Jitendra Gupta",
+    "phone_number": "+919832885893",
+    "profession": "House Cleaner",
+    "category": "House Cleaners",
+    "city": "Mumbai",
+    "area": "Borivali",
+    "years_of_experience": 11,
+    "rating": 4.7,
+    "total_reviews": 274,
+    "availability_status": "Available",
+    "verification_status": "Verified",
+    "languages": [
+      "Marathi",
+      "Hindi",
+      "English"
+    ],
+    "hourly_rate": 150,
+    "profile_image": "https://randomuser.me/api/portraits/men/49.jpg",
+    "description": "Thorough home cleaning associate for post-renovation cleaning, kitchen deep sweeps, and bathroom sanitization.",
+    "skills": [
+      "Dusting Services",
+      "Kitchen Chimney Cleaning",
+      "Deep Cleaning",
+      "Floor Mopping"
+    ],
+    "created_at": "2025-07-08T12:00:00Z"
+  },
+  {
+    "id": "worker-155",
+    "full_name": "Boman Acharya",
+    "phone_number": "+919616032060",
+    "profession": "House Cleaner",
+    "category": "House Cleaners",
+    "city": "Bangalore",
+    "area": "HSR Layout",
+    "years_of_experience": 11,
+    "rating": 3.6,
+    "total_reviews": 276,
+    "availability_status": "Available",
+    "verification_status": "Verified",
+    "languages": [
+      "Kannada",
+      "English",
+      "Hindi"
+    ],
+    "hourly_rate": 190,
+    "profile_image": "https://randomuser.me/api/portraits/men/48.jpg",
+    "description": "Thorough home cleaning associate for post-renovation cleaning, kitchen deep sweeps, and bathroom sanitization.",
+    "skills": [
+      "Dusting Services",
+      "Kitchen Chimney Cleaning",
+      "Deep Cleaning",
+      "Floor Mopping"
+    ],
+    "created_at": "2025-05-20T12:00:00Z"
+  },
+  {
+    "id": "worker-156",
+    "full_name": "Ajay Banerjee",
+    "phone_number": "+919399984980",
+    "profession": "Mobile Repair Technician",
+    "category": "Mobile Repair",
+    "city": "Kolkata",
+    "area": "Behala",
+    "years_of_experience": 11,
+    "rating": 4.5,
+    "total_reviews": 486,
+    "availability_status": "Offline",
+    "verification_status": "Verified",
+    "languages": [
+      "Bengali",
+      "Hindi",
+      "English"
+    ],
+    "hourly_rate": 500,
+    "profile_image": "https://randomuser.me/api/portraits/men/40.jpg",
+    "description": "Independent smartphone repair expert resolving system loops, water crashes, and cracked glass repairs.",
+    "skills": [
+      "Battery Swap",
+      "Software Flashing",
+      "Screen Replacement",
+      "Charging Port Repair"
+    ],
+    "created_at": "2025-06-20T12:00:00Z"
+  },
+  {
+    "id": "worker-157",
+    "full_name": "Raj Patil",
+    "phone_number": "+919245386329",
+    "profession": "Mobile Repair Technician",
+    "category": "Mobile Repair",
+    "city": "Chennai",
+    "area": "Nungambakkam",
+    "years_of_experience": 17,
+    "rating": 3.5,
+    "total_reviews": 92,
+    "availability_status": "Available",
+    "verification_status": "Verified",
+    "languages": [
+      "Tamil",
+      "English",
+      "Hindi"
+    ],
+    "hourly_rate": 700,
+    "profile_image": "https://randomuser.me/api/portraits/men/47.jpg",
+    "description": "Certified mobile device repair worker offering quick battery swaps, port fixtures, and ic repair.",
+    "skills": [
+      "Screen Replacement",
+      "Charging Port Repair",
+      "Software Flashing",
+      "Battery Swap"
+    ],
+    "created_at": "2025-02-17T12:00:00Z"
+  },
+  {
+    "id": "worker-158",
+    "full_name": "Geeta Patil",
+    "phone_number": "+919967494759",
+    "profession": "Mobile Repair Technician",
+    "category": "Mobile Repair",
+    "city": "Lucknow",
+    "area": "Charbagh",
+    "years_of_experience": 4,
+    "rating": 3.7,
+    "total_reviews": 131,
+    "availability_status": "Offline",
+    "verification_status": "Unverified",
+    "languages": [
+      "Hindi",
+      "Urdu",
+      "English"
+    ],
+    "hourly_rate": 690,
+    "profile_image": "https://randomuser.me/api/portraits/women/29.jpg",
+    "description": "Certified mobile device repair worker offering quick battery swaps, port fixtures, and ic repair.",
+    "skills": [
+      "Screen Replacement",
+      "Charging Port Repair",
+      "Battery Swap",
+      "Software Flashing"
+    ],
+    "created_at": "2025-02-09T12:00:00Z"
+  },
+  {
+    "id": "worker-159",
+    "full_name": "Ramesh Tripathi",
+    "phone_number": "+919986325154",
+    "profession": "Mobile Repair Technician",
+    "category": "Mobile Repair",
+    "city": "Ranchi",
+    "area": "Bariatu",
+    "years_of_experience": 8,
+    "rating": 3.8,
+    "total_reviews": 211,
+    "availability_status": "Busy",
+    "verification_status": "Verified",
+    "languages": [
+      "Hindi",
+      "English"
+    ],
+    "hourly_rate": 720,
+    "profile_image": "https://randomuser.me/api/portraits/men/26.jpg",
+    "description": "Independent smartphone repair expert resolving system loops, water crashes, and cracked glass repairs.",
+    "skills": [
+      "Screen Replacement",
+      "Software Flashing",
+      "Battery Swap",
+      "Charging Port Repair"
+    ],
+    "created_at": "2025-12-27T12:00:00Z"
+  },
+  {
+    "id": "worker-160",
+    "full_name": "Hema Gupta",
+    "phone_number": "+919032289764",
+    "profession": "Mobile Repair Technician",
+    "category": "Mobile Repair",
+    "city": "Pune",
+    "area": "Hinjawadi",
+    "years_of_experience": 15,
+    "rating": 4.5,
+    "total_reviews": 466,
+    "availability_status": "Busy",
+    "verification_status": "Unverified",
+    "languages": [
+      "Marathi",
+      "Hindi",
+      "English"
+    ],
+    "hourly_rate": 670,
+    "profile_image": "https://randomuser.me/api/portraits/women/22.jpg",
+    "description": "Experienced level-3 logic board technician and hardware programmer for leading Android and iOS screens.",
+    "skills": [
+      "Charging Port Repair",
+      "Screen Replacement",
+      "Software Flashing",
+      "Battery Swap"
+    ],
+    "created_at": "2025-10-16T12:00:00Z"
+  },
+  {
+    "id": "worker-161",
+    "full_name": "Pankaj Hegde",
+    "phone_number": "+919264716582",
+    "profession": "CCTV Installer",
+    "category": "CCTV Installers",
+    "city": "Hyderabad",
+    "area": "Secunderabad",
+    "years_of_experience": 17,
+    "rating": 3.6,
+    "total_reviews": 288,
+    "availability_status": "Offline",
+    "verification_status": "Verified",
+    "languages": [
+      "Telugu",
+      "English",
+      "Hindi"
+    ],
+    "hourly_rate": 730,
+    "profile_image": "https://randomuser.me/api/portraits/men/5.jpg",
+    "description": "Senior security surveillance technician installing smart IP cameras, multi-channel DVRs, and cloud storage.",
+    "skills": [
+      "CCTV Installation",
+      "DVR Setup",
+      "IP Camera Configuration",
+      "Cabling Works"
+    ],
+    "created_at": "2025-08-27T12:00:00Z"
+  },
+  {
+    "id": "worker-162",
+    "full_name": "Vinod Das",
+    "phone_number": "+919885981023",
+    "profession": "CCTV Installer",
+    "category": "CCTV Installers",
+    "city": "Patna",
+    "area": "Kadamkuan",
+    "years_of_experience": 4,
+    "rating": 4.8,
+    "total_reviews": 328,
+    "availability_status": "Offline",
+    "verification_status": "Verified",
+    "languages": [
+      "Hindi",
+      "Bhojpuri",
+      "English"
+    ],
+    "hourly_rate": 880,
+    "profile_image": "https://randomuser.me/api/portraits/men/12.jpg",
+    "description": "CCTV cabling expert specializing in hidden wirings, building surveillance layouts, and mobile integrations.",
+    "skills": [
+      "DVR Setup",
+      "Cabling Works",
+      "IP Camera Configuration",
+      "CCTV Installation"
+    ],
+    "created_at": "2025-03-06T12:00:00Z"
+  },
+  {
+    "id": "worker-163",
+    "full_name": "Krishna Tripathi",
+    "phone_number": "+919419622489",
+    "profession": "CCTV Installer",
+    "category": "CCTV Installers",
+    "city": "Delhi",
+    "area": "Vasant Kunj",
+    "years_of_experience": 16,
+    "rating": 3.7,
+    "total_reviews": 343,
+    "availability_status": "Available",
+    "verification_status": "Verified",
+    "languages": [
+      "Hindi",
+      "English"
+    ],
+    "hourly_rate": 920,
+    "profile_image": "https://randomuser.me/api/portraits/men/12.jpg",
+    "description": "Senior security surveillance technician installing smart IP cameras, multi-channel DVRs, and cloud storage.",
+    "skills": [
+      "DVR Setup",
+      "Cabling Works",
+      "IP Camera Configuration",
+      "CCTV Installation"
+    ],
+    "created_at": "2025-02-16T12:00:00Z"
+  },
+  {
+    "id": "worker-164",
+    "full_name": "Harish Nair",
+    "phone_number": "+919804691427",
+    "profession": "CCTV Installer",
+    "category": "CCTV Installers",
+    "city": "Mumbai",
+    "area": "Chembur",
+    "years_of_experience": 13,
+    "rating": 4.6,
+    "total_reviews": 162,
+    "availability_status": "Available",
+    "verification_status": "Verified",
+    "languages": [
+      "Marathi",
+      "Hindi",
+      "English"
+    ],
+    "hourly_rate": 460,
+    "profile_image": "https://randomuser.me/api/portraits/men/43.jpg",
+    "description": "Senior security surveillance technician installing smart IP cameras, multi-channel DVRs, and cloud storage.",
+    "skills": [
+      "CCTV Installation",
+      "DVR Setup",
+      "Cabling Works",
+      "IP Camera Configuration"
+    ],
+    "created_at": "2025-12-27T12:00:00Z"
+  },
+  {
+    "id": "worker-165",
+    "full_name": "Gagan Pillai",
+    "phone_number": "+919571043572",
+    "profession": "CCTV Installer",
+    "category": "CCTV Installers",
+    "city": "Bangalore",
+    "area": "Electronic City",
+    "years_of_experience": 14,
+    "rating": 3.6,
+    "total_reviews": 102,
+    "availability_status": "Offline",
+    "verification_status": "Verified",
+    "languages": [
+      "Kannada",
+      "English",
+      "Hindi"
+    ],
+    "hourly_rate": 650,
+    "profile_image": "https://randomuser.me/api/portraits/men/32.jpg",
+    "description": "Certified security alarm planner providing robust home alarm systems, lock setups, and camera fine-tuning.",
+    "skills": [
+      "CCTV Installation",
+      "IP Camera Configuration",
+      "Cabling Works",
+      "DVR Setup"
+    ],
+    "created_at": "2025-10-07T12:00:00Z"
+  },
+  {
+    "id": "worker-166",
+    "full_name": "Arvind Pillai",
+    "phone_number": "+919364958364",
+    "profession": "RO Water Technician",
+    "category": "RO Service",
+    "city": "Kolkata",
+    "area": "Dum Dum",
+    "years_of_experience": 9,
+    "rating": 4.3,
+    "total_reviews": 500,
+    "availability_status": "Available",
+    "verification_status": "Verified",
+    "languages": [
+      "Bengali",
+      "Hindi",
+      "English"
+    ],
+    "hourly_rate": 490,
+    "profile_image": "https://randomuser.me/api/portraits/men/30.jpg",
+    "description": "RO purifier specialist altering carbon filters, measuring water TDS values, and fixing booster pumps.",
+    "skills": [
+      "Membrane Swapping",
+      "Water Purifier Repair",
+      "TDS Calibration",
+      "RO Filter Change"
+    ],
+    "created_at": "2025-12-05T12:00:00Z"
+  },
+  {
+    "id": "worker-167",
+    "full_name": "Usha Tripathi",
+    "phone_number": "+919789148050",
+    "profession": "RO Water Technician",
+    "category": "RO Service",
+    "city": "Chennai",
+    "area": "Guindy",
+    "years_of_experience": 12,
+    "rating": 3.7,
+    "total_reviews": 100,
+    "availability_status": "Offline",
+    "verification_status": "Verified",
+    "languages": [
+      "Tamil",
+      "English",
+      "Hindi"
+    ],
+    "hourly_rate": 510,
+    "profile_image": "https://randomuser.me/api/portraits/women/31.jpg",
+    "description": "Water filtration service mechanic resolving pump sounds, leaks, and conducting general RO membrane tuning.",
+    "skills": [
+      "RO Filter Change",
+      "Water Purifier Repair",
+      "Membrane Swapping",
+      "TDS Calibration"
+    ],
+    "created_at": "2025-12-24T12:00:00Z"
+  },
+  {
+    "id": "worker-168",
+    "full_name": "Anil Chand",
+    "phone_number": "+919817717472",
+    "profession": "RO Water Technician",
+    "category": "RO Service",
+    "city": "Lucknow",
+    "area": "Jankipuram",
+    "years_of_experience": 3,
+    "rating": 3.8,
+    "total_reviews": 130,
+    "availability_status": "Offline",
+    "verification_status": "Unverified",
+    "languages": [
+      "Hindi",
+      "Urdu",
+      "English"
+    ],
+    "hourly_rate": 430,
+    "profile_image": "https://randomuser.me/api/portraits/men/45.jpg",
+    "description": "RO purifier specialist altering carbon filters, measuring water TDS values, and fixing booster pumps.",
+    "skills": [
+      "Water Purifier Repair",
+      "TDS Calibration",
+      "RO Filter Change",
+      "Membrane Swapping"
+    ],
+    "created_at": "2025-03-24T12:00:00Z"
+  },
+  {
+    "id": "worker-169",
+    "full_name": "Sandeep Pandey",
+    "phone_number": "+919857295239",
+    "profession": "RO Water Technician",
+    "category": "RO Service",
+    "city": "Ranchi",
+    "area": "Dhurwa",
+    "years_of_experience": 17,
+    "rating": 4.9,
+    "total_reviews": 135,
+    "availability_status": "Busy",
+    "verification_status": "Verified",
+    "languages": [
+      "Hindi",
+      "English"
+    ],
+    "hourly_rate": 570,
+    "profile_image": "https://randomuser.me/api/portraits/men/46.jpg",
+    "description": "Water filtration service mechanic resolving pump sounds, leaks, and conducting general RO membrane tuning.",
+    "skills": [
+      "RO Filter Change",
+      "Water Purifier Repair",
+      "Membrane Swapping",
+      "TDS Calibration"
+    ],
+    "created_at": "2025-04-19T12:00:00Z"
+  },
+  {
+    "id": "worker-170",
+    "full_name": "Bobby Verma",
+    "phone_number": "+919631777731",
+    "profession": "RO Water Technician",
+    "category": "RO Service",
+    "city": "Pune",
+    "area": "Hadapsar",
+    "years_of_experience": 4,
+    "rating": 4.6,
+    "total_reviews": 460,
+    "availability_status": "Offline",
+    "verification_status": "Verified",
+    "languages": [
+      "Marathi",
+      "Hindi",
+      "English"
+    ],
+    "hourly_rate": 540,
+    "profile_image": "https://randomuser.me/api/portraits/men/30.jpg",
+    "description": "RO purifier specialist altering carbon filters, measuring water TDS values, and fixing booster pumps.",
+    "skills": [
+      "RO Filter Change",
+      "Membrane Swapping",
+      "Water Purifier Repair",
+      "TDS Calibration"
+    ],
+    "created_at": "2025-01-06T12:00:00Z"
+  },
+  {
+    "id": "worker-171",
+    "full_name": "Salim Kar",
+    "phone_number": "+919595480080",
+    "profession": "Welder",
+    "category": "Welders",
+    "city": "Hyderabad",
+    "area": "Begumpet",
+    "years_of_experience": 14,
+    "rating": 4.1,
+    "total_reviews": 222,
+    "availability_status": "Available",
+    "verification_status": "Verified",
+    "languages": [
+      "Telugu",
+      "English",
+      "Hindi"
+    ],
+    "hourly_rate": 750,
+    "profile_image": "https://randomuser.me/api/portraits/men/32.jpg",
+    "description": "Skilled metal worker specialized in stainless steel railings, custom windows, and onsite balcony repairs.",
+    "skills": [
+      "Arc Welding",
+      "Metal Fabrications",
+      "Gate Repair",
+      "Grid Structuring"
+    ],
+    "created_at": "2025-10-03T12:00:00Z"
+  },
+  {
+    "id": "worker-172",
+    "full_name": "Ramesh Sen",
+    "phone_number": "+919888532058",
+    "profession": "Welder",
+    "category": "Welders",
+    "city": "Patna",
+    "area": "Fraser Road",
+    "years_of_experience": 15,
+    "rating": 3.6,
+    "total_reviews": 36,
+    "availability_status": "Available",
+    "verification_status": "Verified",
+    "languages": [
+      "Hindi",
+      "Bhojpuri",
+      "English"
+    ],
+    "hourly_rate": 450,
+    "profile_image": "https://randomuser.me/api/portraits/men/32.jpg",
+    "description": "On-call metal welder executing precision structural welds, heavy bracket fittings, and emergency hinges fixes.",
+    "skills": [
+      "Metal Fabrications",
+      "Grid Structuring",
+      "Arc Welding",
+      "Gate Repair"
+    ],
+    "created_at": "2025-06-22T12:00:00Z"
+  },
+  {
+    "id": "worker-173",
+    "full_name": "Asha Mishra",
+    "phone_number": "+919199338601",
+    "profession": "Welder",
+    "category": "Welders",
+    "city": "Delhi",
+    "area": "Hauz Khas",
+    "years_of_experience": 12,
+    "rating": 4,
+    "total_reviews": 393,
+    "availability_status": "Available",
+    "verification_status": "Verified",
+    "languages": [
+      "Hindi",
+      "English"
+    ],
+    "hourly_rate": 630,
+    "profile_image": "https://randomuser.me/api/portraits/women/32.jpg",
+    "description": "On-call metal welder executing precision structural welds, heavy bracket fittings, and emergency hinges fixes.",
+    "skills": [
+      "Grid Structuring",
+      "Gate Repair",
+      "Metal Fabrications",
+      "Arc Welding"
+    ],
+    "created_at": "2025-09-26T12:00:00Z"
+  },
+  {
+    "id": "worker-174",
+    "full_name": "Alok Verma",
+    "phone_number": "+919774975263",
+    "profession": "Welder",
+    "category": "Welders",
+    "city": "Mumbai",
+    "area": "Powai",
+    "years_of_experience": 7,
+    "rating": 4.4,
+    "total_reviews": 122,
+    "availability_status": "Busy",
+    "verification_status": "Verified",
+    "languages": [
+      "Marathi",
+      "Hindi",
+      "English"
+    ],
+    "hourly_rate": 770,
+    "profile_image": "https://randomuser.me/api/portraits/men/11.jpg",
+    "description": "Skilled metal worker specialized in stainless steel railings, custom windows, and onsite balcony repairs.",
+    "skills": [
+      "Grid Structuring",
+      "Gate Repair",
+      "Metal Fabrications",
+      "Arc Welding"
+    ],
+    "created_at": "2025-02-01T12:00:00Z"
+  },
+  {
+    "id": "worker-175",
+    "full_name": "Manoj Bala",
+    "phone_number": "+919727909837",
+    "profession": "Welder",
+    "category": "Welders",
+    "city": "Bangalore",
+    "area": "Malleshwaram",
+    "years_of_experience": 3,
+    "rating": 3.9,
+    "total_reviews": 384,
+    "availability_status": "Available",
+    "verification_status": "Verified",
+    "languages": [
+      "Kannada",
+      "English",
+      "Hindi"
+    ],
+    "hourly_rate": 710,
+    "profile_image": "https://randomuser.me/api/portraits/men/34.jpg",
+    "description": "On-call metal welder executing precision structural welds, heavy bracket fittings, and emergency hinges fixes.",
+    "skills": [
+      "Arc Welding",
+      "Metal Fabrications",
+      "Gate Repair",
+      "Grid Structuring"
+    ],
+    "created_at": "2025-04-05T12:00:00Z"
+  },
+  {
+    "id": "worker-176",
+    "full_name": "Abhay Sen",
+    "phone_number": "+919921975437",
+    "profession": "Tailor",
+    "category": "Tailors",
+    "city": "Kolkata",
+    "area": "Alipore",
+    "years_of_experience": 18,
+    "rating": 4.6,
+    "total_reviews": 436,
+    "availability_status": "Busy",
+    "verification_status": "Verified",
+    "languages": [
+      "Bengali",
+      "Hindi",
+      "English"
+    ],
+    "hourly_rate": 250,
+    "profile_image": "https://randomuser.me/api/portraits/men/40.jpg",
+    "description": "Custom designer tailor specialized in traditional ethnic dresses, custom blouse stitchings, and trousers.",
+    "skills": [
+      "Suit Tailoring",
+      "Alterations Services",
+      "Custom Stitching",
+      "Blouse Stitching"
+    ],
+    "created_at": "2025-07-09T12:00:00Z"
+  },
+  {
+    "id": "worker-177",
+    "full_name": "Kamlesh Kulkarni",
+    "phone_number": "+919005184755",
+    "profession": "Tailor",
+    "category": "Tailors",
+    "city": "Chennai",
+    "area": "Sholinganallur",
+    "years_of_experience": 11,
+    "rating": 4.5,
+    "total_reviews": 419,
+    "availability_status": "Available",
+    "verification_status": "Verified",
+    "languages": [
+      "Tamil",
+      "English",
+      "Hindi"
+    ],
+    "hourly_rate": 240,
+    "profile_image": "https://randomuser.me/api/portraits/women/8.jpg",
+    "description": "Custom designer tailor specialized in traditional ethnic dresses, custom blouse stitchings, and trousers.",
+    "skills": [
+      "Alterations Services",
+      "Custom Stitching",
+      "Suit Tailoring",
+      "Blouse Stitching"
+    ],
+    "created_at": "2025-09-15T12:00:00Z"
+  },
+  {
+    "id": "worker-178",
+    "full_name": "Vicky Roy",
+    "phone_number": "+919432898361",
+    "profession": "Tailor",
+    "category": "Tailors",
+    "city": "Lucknow",
+    "area": "Mahanagar",
+    "years_of_experience": 6,
+    "rating": 3.8,
+    "total_reviews": 130,
+    "availability_status": "Available",
+    "verification_status": "Verified",
+    "languages": [
+      "Hindi",
+      "Urdu",
+      "English"
+    ],
+    "hourly_rate": 280,
+    "profile_image": "https://randomuser.me/api/portraits/men/4.jpg",
+    "description": "Master draper and alteration expert providing custom fit adjustments or fashion catalog replications.",
+    "skills": [
+      "Blouse Stitching",
+      "Custom Stitching",
+      "Alterations Services",
+      "Suit Tailoring"
+    ],
+    "created_at": "2025-12-02T12:00:00Z"
+  },
+  {
+    "id": "worker-179",
+    "full_name": "Manoj Verma",
+    "phone_number": "+919333395320",
+    "profession": "Tailor",
+    "category": "Tailors",
+    "city": "Ranchi",
+    "area": "Harmu",
+    "years_of_experience": 20,
+    "rating": 4.3,
+    "total_reviews": 98,
+    "availability_status": "Available",
+    "verification_status": "Verified",
+    "languages": [
+      "Hindi",
+      "English"
+    ],
+    "hourly_rate": 500,
+    "profile_image": "https://randomuser.me/api/portraits/men/29.jpg",
+    "description": "Master draper and alteration expert providing custom fit adjustments or fashion catalog replications.",
+    "skills": [
+      "Custom Stitching",
+      "Alterations Services",
+      "Suit Tailoring",
+      "Blouse Stitching"
+    ],
+    "created_at": "2025-12-11T12:00:00Z"
+  },
+  {
+    "id": "worker-180",
+    "full_name": "Boman Shetty",
+    "phone_number": "+919093518268",
+    "profession": "Tailor",
+    "category": "Tailors",
+    "city": "Pune",
+    "area": "Shivaji Nagar",
+    "years_of_experience": 8,
+    "rating": 4.1,
+    "total_reviews": 6,
+    "availability_status": "Busy",
+    "verification_status": "Verified",
+    "languages": [
+      "Marathi",
+      "Hindi",
+      "English"
+    ],
+    "hourly_rate": 370,
+    "profile_image": "https://randomuser.me/api/portraits/men/44.jpg",
+    "description": "Master draper and alteration expert providing custom fit adjustments or fashion catalog replications.",
+    "skills": [
+      "Suit Tailoring",
+      "Alterations Services",
+      "Custom Stitching",
+      "Blouse Stitching"
+    ],
+    "created_at": "2025-09-03T12:00:00Z"
+  },
+  {
+    "id": "worker-181",
+    "full_name": "Kavita Rawat",
+    "phone_number": "+919666964186",
+    "profession": "Mason",
+    "category": "Masons",
+    "city": "Hyderabad",
+    "area": "Miyapur",
+    "years_of_experience": 1,
+    "rating": 4.3,
+    "total_reviews": 28,
+    "availability_status": "Available",
+    "verification_status": "Verified",
+    "languages": [
+      "Telugu",
+      "English",
+      "Hindi"
+    ],
+    "hourly_rate": 390,
+    "profile_image": "https://randomuser.me/api/portraits/women/25.jpg",
+    "description": "Reliable structural brickmason doing boundary wall laying, mortar mixing controls, and floor leveling.",
+    "skills": [
+      "Tile Installation",
+      "Foundation Laying",
+      "Cement Plastering",
+      "Brick Laying"
+    ],
+    "created_at": "2025-04-19T12:00:00Z"
+  },
+  {
+    "id": "worker-182",
+    "full_name": "Dolly Rao",
+    "phone_number": "+919971037269",
+    "profession": "Mason",
+    "category": "Masons",
+    "city": "Patna",
+    "area": "Kidwaipuri",
+    "years_of_experience": 13,
+    "rating": 4.8,
+    "total_reviews": 261,
+    "availability_status": "Busy",
+    "verification_status": "Verified",
+    "languages": [
+      "Hindi",
+      "Bhojpuri",
+      "English"
+    ],
+    "hourly_rate": 620,
+    "profile_image": "https://randomuser.me/api/portraits/women/12.jpg",
+    "description": "Experienced construction mason specialized in concrete column layouts, wall plastering, and brick alignments.",
+    "skills": [
+      "Brick Laying",
+      "Cement Plastering",
+      "Foundation Laying",
+      "Tile Installation"
+    ],
+    "created_at": "2025-09-21T12:00:00Z"
+  },
+  {
+    "id": "worker-183",
+    "full_name": "Suresh Rao",
+    "phone_number": "+919475876938",
+    "profession": "Mason",
+    "category": "Masons",
+    "city": "Delhi",
+    "area": "Nehru Place",
+    "years_of_experience": 15,
+    "rating": 3.5,
+    "total_reviews": 152,
+    "availability_status": "Offline",
+    "verification_status": "Verified",
+    "languages": [
+      "Hindi",
+      "English"
+    ],
+    "hourly_rate": 570,
+    "profile_image": "https://randomuser.me/api/portraits/men/9.jpg",
+    "description": "Reliable structural brickmason doing boundary wall laying, mortar mixing controls, and floor leveling.",
+    "skills": [
+      "Brick Laying",
+      "Cement Plastering",
+      "Tile Installation",
+      "Foundation Laying"
+    ],
+    "created_at": "2025-05-21T12:00:00Z"
+  },
+  {
+    "id": "worker-184",
+    "full_name": "Priya Chand",
+    "phone_number": "+919995023491",
+    "profession": "Mason",
+    "category": "Masons",
+    "city": "Mumbai",
+    "area": "Thane",
+    "years_of_experience": 19,
+    "rating": 4.1,
+    "total_reviews": 329,
+    "availability_status": "Available",
+    "verification_status": "Unverified",
+    "languages": [
+      "Marathi",
+      "Hindi",
+      "English"
+    ],
+    "hourly_rate": 750,
+    "profile_image": "https://randomuser.me/api/portraits/women/19.jpg",
+    "description": "Reliable structural brickmason doing boundary wall laying, mortar mixing controls, and floor leveling.",
+    "skills": [
+      "Foundation Laying",
+      "Tile Installation",
+      "Cement Plastering",
+      "Brick Laying"
+    ],
+    "created_at": "2025-06-06T12:00:00Z"
+  },
+  {
+    "id": "worker-185",
+    "full_name": "Mohit Iyer",
+    "phone_number": "+919269349111",
+    "profession": "Mason",
+    "category": "Masons",
+    "city": "Bangalore",
+    "area": "Banashankari",
+    "years_of_experience": 1,
+    "rating": 4.2,
+    "total_reviews": 309,
+    "availability_status": "Available",
+    "verification_status": "Verified",
+    "languages": [
+      "Kannada",
+      "English",
+      "Hindi"
+    ],
+    "hourly_rate": 680,
+    "profile_image": "https://randomuser.me/api/portraits/men/2.jpg",
+    "description": "Experienced construction mason specialized in concrete column layouts, wall plastering, and brick alignments.",
+    "skills": [
+      "Brick Laying",
+      "Cement Plastering",
+      "Foundation Laying",
+      "Tile Installation"
+    ],
+    "created_at": "2025-06-13T12:00:00Z"
+  },
+  {
+    "id": "worker-186",
+    "full_name": "Usha Jadhav",
+    "phone_number": "+919437888985",
+    "profession": "Bike Mechanic",
+    "category": "Mechanics",
+    "city": "Kolkata",
+    "area": "Shyambazar",
+    "years_of_experience": 1,
+    "rating": 4,
+    "total_reviews": 298,
+    "availability_status": "Available",
+    "verification_status": "Verified",
+    "languages": [
+      "Bengali",
+      "Hindi",
+      "English"
+    ],
+    "hourly_rate": 520,
+    "profile_image": "https://randomuser.me/api/portraits/women/17.jpg",
+    "description": "Vastly experienced bike mechanic doing engine overhauls, carburetor setups, and performance modifications.",
+    "skills": [
+      "Chain Adjustment",
+      "Engine Oil Swaps",
+      "Carburetor Tuning",
+      "Two-Wheeler Repair"
+    ],
+    "created_at": "2025-04-09T12:00:00Z"
+  },
+  {
+    "id": "worker-187",
+    "full_name": "Shabana Tripathi",
+    "phone_number": "+919065235874",
+    "profession": "Bike Mechanic",
+    "category": "Mechanics",
+    "city": "Chennai",
+    "area": "Tambaram",
+    "years_of_experience": 4,
+    "rating": 3.7,
+    "total_reviews": 43,
+    "availability_status": "Offline",
+    "verification_status": "Verified",
+    "languages": [
+      "Tamil",
+      "English",
+      "Hindi"
+    ],
+    "hourly_rate": 440,
+    "profile_image": "https://randomuser.me/api/portraits/women/18.jpg",
+    "description": "Vastly experienced bike mechanic doing engine overhauls, carburetor setups, and performance modifications.",
+    "skills": [
+      "Carburetor Tuning",
+      "Chain Adjustment",
+      "Engine Oil Swaps",
+      "Two-Wheeler Repair"
+    ],
+    "created_at": "2025-01-06T12:00:00Z"
+  },
+  {
+    "id": "worker-188",
+    "full_name": "Ratna Verma",
+    "phone_number": "+919928060875",
+    "profession": "Bike Mechanic",
+    "category": "Mechanics",
+    "city": "Lucknow",
+    "area": "Ashiyana",
+    "years_of_experience": 18,
+    "rating": 4.1,
+    "total_reviews": 238,
+    "availability_status": "Available",
+    "verification_status": "Verified",
+    "languages": [
+      "Hindi",
+      "Urdu",
+      "English"
+    ],
+    "hourly_rate": 210,
+    "profile_image": "https://randomuser.me/api/portraits/women/35.jpg",
+    "description": "Vastly experienced bike mechanic doing engine overhauls, carburetor setups, and performance modifications.",
+    "skills": [
+      "Engine Oil Swaps",
+      "Chain Adjustment",
+      "Two-Wheeler Repair",
+      "Carburetor Tuning"
+    ],
+    "created_at": "2025-12-21T12:00:00Z"
+  },
+  {
+    "id": "worker-189",
+    "full_name": "Hema Kar",
+    "phone_number": "+919134441364",
+    "profession": "Bike Mechanic",
+    "category": "Mechanics",
+    "city": "Ranchi",
+    "area": "Hindpiri",
+    "years_of_experience": 6,
+    "rating": 3.8,
+    "total_reviews": 43,
+    "availability_status": "Available",
+    "verification_status": "Verified",
+    "languages": [
+      "Hindi",
+      "English"
+    ],
+    "hourly_rate": 480,
+    "profile_image": "https://randomuser.me/api/portraits/women/14.jpg",
+    "description": "Prompt two-wheeler technician focused on chain lubrication, brake pad swaps, and complete fork tune-ups.",
+    "skills": [
+      "Two-Wheeler Repair",
+      "Engine Oil Swaps",
+      "Chain Adjustment",
+      "Carburetor Tuning"
+    ],
+    "created_at": "2025-07-28T12:00:00Z"
+  },
+  {
+    "id": "worker-190",
+    "full_name": "Suresh Yadav",
+    "phone_number": "+919534760289",
+    "profession": "Bike Mechanic",
+    "category": "Mechanics",
+    "city": "Pune",
+    "area": "Wakad",
+    "years_of_experience": 5,
+    "rating": 4,
+    "total_reviews": 273,
+    "availability_status": "Available",
+    "verification_status": "Verified",
+    "languages": [
+      "Marathi",
+      "Hindi",
+      "English"
+    ],
+    "hourly_rate": 270,
+    "profile_image": "https://randomuser.me/api/portraits/men/21.jpg",
+    "description": "Prompt two-wheeler technician focused on chain lubrication, brake pad swaps, and complete fork tune-ups.",
+    "skills": [
+      "Two-Wheeler Repair",
+      "Engine Oil Swaps",
+      "Chain Adjustment",
+      "Carburetor Tuning"
+    ],
+    "created_at": "2025-06-07T12:00:00Z"
+  },
+  {
+    "id": "worker-191",
+    "full_name": "Nisha Sen",
+    "phone_number": "+919788718769",
+    "profession": "Computer Technician",
+    "category": "Computer Techs",
+    "city": "Hyderabad",
+    "area": "Kondapur",
+    "years_of_experience": 8,
+    "rating": 3.9,
+    "total_reviews": 72,
+    "availability_status": "Available",
+    "verification_status": "Verified",
+    "languages": [
+      "Telugu",
+      "English",
+      "Hindi"
+    ],
+    "hourly_rate": 800,
+    "profile_image": "https://randomuser.me/api/portraits/women/20.jpg",
+    "description": "Certified networking tech optimizing dual-band Routers, clearing computer viruses, and upgrading RAM cards.",
+    "skills": [
+      "Laptop Repair",
+      "RAM Upgrading",
+      "Virus Cleanup",
+      "OS Installation"
+    ],
+    "created_at": "2025-03-13T12:00:00Z"
+  },
+  {
+    "id": "worker-192",
+    "full_name": "Ramesh Roy",
+    "phone_number": "+919999009350",
+    "profession": "Computer Technician",
+    "category": "Computer Techs",
+    "city": "Patna",
+    "area": "Shastri Nagar",
+    "years_of_experience": 20,
+    "rating": 4.4,
+    "total_reviews": 302,
+    "availability_status": "Offline",
+    "verification_status": "Verified",
+    "languages": [
+      "Hindi",
+      "Bhojpuri",
+      "English"
+    ],
+    "hourly_rate": 1110,
+    "profile_image": "https://randomuser.me/api/portraits/men/14.jpg",
+    "description": "IT hardware technician doing laptop motherboard debugging, data retrievals, and OS installations.",
+    "skills": [
+      "Laptop Repair",
+      "RAM Upgrading",
+      "Virus Cleanup",
+      "OS Installation"
+    ],
+    "created_at": "2025-11-09T12:00:00Z"
+  },
+  {
+    "id": "worker-193",
+    "full_name": "Anjali Tripathi",
+    "phone_number": "+919997792641",
+    "profession": "Computer Technician",
+    "category": "Computer Techs",
+    "city": "Delhi",
+    "area": "Karol Bagh",
+    "years_of_experience": 17,
+    "rating": 4.6,
+    "total_reviews": 202,
+    "availability_status": "Available",
+    "verification_status": "Verified",
+    "languages": [
+      "Hindi",
+      "English"
+    ],
+    "hourly_rate": 990,
+    "profile_image": "https://randomuser.me/api/portraits/women/30.jpg",
+    "description": "Emergency computer repair worker fixing heating processors, dead laptops, and printer integration setups.",
+    "skills": [
+      "Laptop Repair",
+      "RAM Upgrading",
+      "Virus Cleanup",
+      "OS Installation"
+    ],
+    "created_at": "2025-10-20T12:00:00Z"
+  },
+  {
+    "id": "worker-194",
+    "full_name": "Ramesh Tiwari",
+    "phone_number": "+919440533590",
+    "profession": "Computer Technician",
+    "category": "Computer Techs",
+    "city": "Mumbai",
+    "area": "Worli",
+    "years_of_experience": 18,
+    "rating": 4.2,
+    "total_reviews": 482,
+    "availability_status": "Busy",
+    "verification_status": "Verified",
+    "languages": [
+      "Marathi",
+      "Hindi",
+      "English"
+    ],
+    "hourly_rate": 810,
+    "profile_image": "https://randomuser.me/api/portraits/men/20.jpg",
+    "description": "Emergency computer repair worker fixing heating processors, dead laptops, and printer integration setups.",
+    "skills": [
+      "Laptop Repair",
+      "OS Installation",
+      "Virus Cleanup",
+      "RAM Upgrading"
+    ],
+    "created_at": "2025-02-01T12:00:00Z"
+  },
+  {
+    "id": "worker-195",
+    "full_name": "Kishore Tiwari",
+    "phone_number": "+919910655234",
+    "profession": "Computer Technician",
+    "category": "Computer Techs",
+    "city": "Bangalore",
+    "area": "Hebbal",
+    "years_of_experience": 2,
+    "rating": 5,
+    "total_reviews": 241,
+    "availability_status": "Offline",
+    "verification_status": "Verified",
+    "languages": [
+      "Kannada",
+      "English",
+      "Hindi"
+    ],
+    "hourly_rate": 560,
+    "profile_image": "https://randomuser.me/api/portraits/men/49.jpg",
+    "description": "IT hardware technician doing laptop motherboard debugging, data retrievals, and OS installations.",
+    "skills": [
+      "OS Installation",
+      "Virus Cleanup",
+      "RAM Upgrading",
+      "Laptop Repair"
+    ],
+    "created_at": "2025-09-23T12:00:00Z"
+  },
+  {
+    "id": "worker-196",
+    "full_name": "Anil Bala",
+    "phone_number": "+919791760640",
+    "profession": "Security Guard",
+    "category": "Security Guards",
+    "city": "Kolkata",
+    "area": "Ballygunge",
+    "years_of_experience": 16,
+    "rating": 4.3,
+    "total_reviews": 41,
+    "availability_status": "Available",
+    "verification_status": "Verified",
+    "languages": [
+      "Bengali",
+      "Hindi",
+      "English"
+    ],
+    "hourly_rate": 390,
+    "profile_image": "https://randomuser.me/api/portraits/men/7.jpg",
+    "description": "Punctual, alert residential protection security officer trained in entry registers and visitor management.",
+    "skills": [
+      "Gate Keeping",
+      "Security Alarm Checks",
+      "Patrolling Duties",
+      "Visitor Log Book"
+    ],
+    "created_at": "2025-07-16T12:00:00Z"
+  },
+  {
+    "id": "worker-197",
+    "full_name": "Sanjay Gowda",
+    "phone_number": "+919709236367",
+    "profession": "Security Guard",
+    "category": "Security Guards",
+    "city": "Chennai",
+    "area": "Royapettah",
+    "years_of_experience": 1,
+    "rating": 5,
+    "total_reviews": 309,
+    "availability_status": "Available",
+    "verification_status": "Unverified",
+    "languages": [
+      "Tamil",
+      "English",
+      "Hindi"
+    ],
+    "hourly_rate": 380,
+    "profile_image": "https://randomuser.me/api/portraits/men/11.jpg",
+    "description": "Vigilant watchman managing modern digital security apps, perimeter inspections, and night duty shifts.",
+    "skills": [
+      "Visitor Log Book",
+      "Patrolling Duties",
+      "Gate Keeping",
+      "Security Alarm Checks"
+    ],
+    "created_at": "2025-06-02T12:00:00Z"
+  },
+  {
+    "id": "worker-198",
+    "full_name": "Aarti Gupta",
+    "phone_number": "+919053500490",
+    "profession": "Security Guard",
+    "category": "Security Guards",
+    "city": "Lucknow",
+    "area": "Chowk",
+    "years_of_experience": 5,
+    "rating": 3.7,
+    "total_reviews": 163,
+    "availability_status": "Available",
+    "verification_status": "Verified",
+    "languages": [
+      "Hindi",
+      "Urdu",
+      "English"
+    ],
+    "hourly_rate": 330,
+    "profile_image": "https://randomuser.me/api/portraits/women/31.jpg",
+    "description": "Ex-serviceman physical security guard with expertise in fire-safety response and emergency patrol.",
+    "skills": [
+      "Security Alarm Checks",
+      "Visitor Log Book",
+      "Patrolling Duties",
+      "Gate Keeping"
+    ],
+    "created_at": "2025-05-09T12:00:00Z"
+  },
+  {
+    "id": "worker-199",
+    "full_name": "Shweta Deshmukh",
+    "phone_number": "+919236519702",
+    "profession": "Security Guard",
+    "category": "Security Guards",
+    "city": "Ranchi",
+    "area": "Ratu Road",
+    "years_of_experience": 12,
+    "rating": 3.9,
+    "total_reviews": 327,
+    "availability_status": "Busy",
+    "verification_status": "Verified",
+    "languages": [
+      "Hindi",
+      "English"
+    ],
+    "hourly_rate": 330,
+    "profile_image": "https://randomuser.me/api/portraits/women/13.jpg",
+    "description": "Ex-serviceman physical security guard with expertise in fire-safety response and emergency patrol.",
+    "skills": [
+      "Security Alarm Checks",
+      "Visitor Log Book",
+      "Gate Keeping",
+      "Patrolling Duties"
+    ],
+    "created_at": "2025-11-02T12:00:00Z"
+  },
+  {
+    "id": "worker-200",
+    "full_name": "Gagan Solanki",
+    "phone_number": "+919640778559",
+    "profession": "Security Guard",
+    "category": "Security Guards",
+    "city": "Pune",
+    "area": "Camp",
+    "years_of_experience": 4,
+    "rating": 4.1,
+    "total_reviews": 9,
+    "availability_status": "Available",
+    "verification_status": "Verified",
+    "languages": [
+      "Marathi",
+      "Hindi",
+      "English"
+    ],
+    "hourly_rate": 240,
+    "profile_image": "https://randomuser.me/api/portraits/men/33.jpg",
+    "description": "Punctual, alert residential protection security officer trained in entry registers and visitor management.",
+    "skills": [
+      "Gate Keeping",
+      "Patrolling Duties",
+      "Security Alarm Checks",
+      "Visitor Log Book"
+    ],
+    "created_at": "2025-10-08T12:00:00Z"
+  }
+]
